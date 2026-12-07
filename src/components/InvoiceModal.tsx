@@ -113,11 +113,11 @@ export default function InvoiceModal({
     ctx.fillStyle = '#240E35';
     ctx.fillRect(0, 0, width, 110);
 
-    ctx.fillStyle = '#FFD700';
+    ctx.fillStyle = '#E4DACB';
     ctx.font = 'bold 26px sans-serif';
     ctx.fillText('YP MODAS', 36, 48);
 
-    ctx.fillStyle = '#FFF3B0';
+    ctx.fillStyle = '#F5F0E8';
     ctx.font = '600 13px sans-serif';
     ctx.fillText('GORROS QUIRÚRGICOS • NOTA DE PEDIDO DIGITAL', 36, 72);
 
@@ -185,12 +185,12 @@ export default function InvoiceModal({
     y += 16;
     ctx.fillStyle = isWholesale ? '#1B0928' : '#FBF8F5';
     ctx.fillRect(36, y, width - 72, 136);
-    ctx.strokeStyle = isWholesale ? '#FFD700' : '#E8DFF0';
+    ctx.strokeStyle = isWholesale ? '#E4DACB' : '#E8DFF0';
     ctx.lineWidth = 2;
     ctx.strokeRect(36, y, width - 72, 136);
 
-    const textColor = isWholesale ? '#FFF3B0' : '#5A4A62';
-    const highlightColor = isWholesale ? '#FFD700' : '#5C2E7A';
+    const textColor = isWholesale ? '#F5F0E8' : '#5A4A62';
+    const highlightColor = isWholesale ? '#E4DACB' : '#5C2E7A';
 
     ctx.fillStyle = textColor;
     ctx.font = '600 13px sans-serif';
@@ -201,7 +201,7 @@ export default function InvoiceModal({
       y + 56
     );
     if (isWholesale && savingsUSD > 0) {
-      ctx.fillStyle = '#FFD700';
+      ctx.fillStyle = '#E4DACB';
       ctx.fillText(`Ahorro mayorista: -$${savingsUSD.toFixed(2)} USD`, 56, y + 80);
     }
 
@@ -217,7 +217,7 @@ export default function InvoiceModal({
     }
 
     ctx.textAlign = 'center';
-    ctx.fillStyle = isWholesale ? '#FFD700' : '#9A8AA2';
+    ctx.fillStyle = isWholesale ? '#E4DACB' : '#9A8AA2';
     ctx.font = '12px sans-serif';
     ctx.fillText('WhatsApp: +58 414-6430116 • Catálogo Oficial YP Modas', width / 2, y + 118);
 
